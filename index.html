@@ -728,9 +728,10 @@
   }
   .wa-float .wic{background:#fff;border-radius:50%;width:46px;height:46px;display:grid;place-items:center;flex:none}
   .wa-float .wic svg{width:27px;height:27px;fill:#1eb85a}
+  /* En móvil la barra fija de abajo ya trae el botón de WhatsApp,
+     así que el flotante se oculta para no tapar botones ni texto. */
   @media(max-width:940px){
-    .wa-float{bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));right:14px;font-size:14px;padding-right:20px}
-    .wa-float .wic{width:40px;height:40px}
+    .wa-float{display:none}
   }
 
   /* proceso */
